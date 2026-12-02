@@ -1,17 +1,79 @@
-# mysix_app
+# 🛍️ Flutter Product Store App – Task 6
 
-A new Flutter project.
+## 📌 Project Overview
+This project is developed as part of the Flutter Developer Internship – Task 6.
 
-## Getting Started
+The objective of this project is to create a professional and attractive E-Commerce Product Store UI using Flutter and Dart.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Display 4 sample products.
+- Product images with proper sizing.
+- Product name and category.
+- Product price with attractive styling.
+- Short product descriptions.
+- Reusable Product Card Widget.
+- Add to Cart button.
+- Favorite heart icon with toggle functionality.
+- Two-column GridView layout.
+- Shopping Cart Counter.
+- Modern UI with purple gradient design.
+- Rounded corners and card shadows.
+- Responsive product layout.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 📱 Products
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Headphones
+2. Smart Watch
+3. Sneakers
+4. Backpack
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Android Studio
+- Material Design
+- GridView.builder
+- StatefulWidget
+- StatelessWidget
+- Card and Container
+- Image.network
+- Icon and IconButton
+
+## 🎯 Concepts Learned
+
+- Creating reusable Flutter widgets.
+- Displaying products using GridView.
+- Managing state using setState().
+- Implementing favorite functionality.
+- Implementing Add to Cart functionality.
+- Designing responsive mobile interfaces.
+
+## 🚀 How to Run
+
+1. Clone this repository.
+2. Open the project in Android Studio.
+3. Run the following command:
+
+```bash
+flutter pub get
+```
+
+4. Start the application:
+
+```bash
+flutter run
+```
+
+## 👨‍💻 Developer
+
+**Name:** AZEEM
+
+**Project:** Flutter Developer Internship – Task 6
+
+**App Name:** My Product Store
+
+---
+
+⭐ Developed with Flutter and Dart.
